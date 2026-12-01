@@ -9,7 +9,8 @@
     "breakdown": "Split an oversized or vague card into small, independently-shippable subtasks.",
     "prune": "Remove dead weight: duplicates, done-but-open, obsolete and zombie cards.",
     "dependency-graph": "Print the dependency graph of open + closed cards: Mermaid, ASCII tree, cycles.",
-    "release": "Promote develop to master as a versioned release: acceptance guide, full suite, migrations, sandbox smoke, human walkthrough, tag, prod verify."
+    "release": "Promote develop to master as a versioned release: acceptance guide, full suite, migrations, sandbox smoke, human walkthrough, tag, prod verify.",
+    "express-release": "Express release: develop to master with targeted gates, short Riesgo checklist, tag and prod verify. Escalates to /release when the range is big or risky."
   },
   "es": {
     "title": "Gestión de proyectos",
@@ -21,7 +22,8 @@
       "breakdown": "Divide una tarjeta grande o vaga en subtareas pequeñas y entregables por separado.",
       "prune": "Elimina peso muerto: duplicados, hechas-pero-abiertas, obsoletas y tarjetas zombi.",
       "dependency-graph": "Imprime el grafo de dependencias de tarjetas abiertas + cerradas: Mermaid, árbol ASCII, ciclos.",
-      "release": "Pasa develop a master como release versionado: guía de aceptación, suite completa, migraciones, smoke en sandbox, revisión humana, tag y verificación en prod."
+      "release": "Pasa develop a master como release versionado: guía de aceptación, suite completa, migraciones, smoke en sandbox, revisión humana, tag y verificación en prod.",
+      "express-release": "Release express: develop a master con gates dirigidos, checklist corto de riesgos, tag y verificación en prod. Escala a /release si el rango es grande o riesgoso."
     }
   }
 }
